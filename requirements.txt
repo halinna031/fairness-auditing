@@ -1,0 +1,6 @@
+numpy>=1.20
+scipy
+pandas
+matplotlib
+scikit-learn
+folktables
